@@ -1,14 +1,16 @@
-# Gestion des Tâches
+Gestion des Taches
+Application console en Python pour gerer des taches quotidiennes (Version 2).
 
-Application console en Python pour gérer des tâches quotidiennes.
+Fonctionnalités
+1.Ajouter une tache
+2.Afficher les taches
+3.Rechercher une tache
+4.Modifier une tache
+5.Supprimer une tache
+6.Marquer une tache comme terminee
+1.Quitter l'application
 
-## Fonctionnalités
-- 1. Ajouter une tâche (refuse la saisie vide).
-- 2. Afficher les tâches (avec numéro et message si liste vide).
-- 3. Rechercher une tâche (par mot-clé).
-- 0. Quitter l'application.
-
-## Exécution
-1. Ouvrir le dossier dans Visual Studio Code.
-2. Ouvrir le fichier main.py.
-3. Cliquer sur le bouton « Run Python File » en haut à droite.
+Execution
+1.Ouvrir le dossier dans VS Code.
+2.Ouvrir le fichier main.py.
+3.Cliquer sur le bouton Run Python File.
